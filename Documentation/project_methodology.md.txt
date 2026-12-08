@@ -1,0 +1,59 @@
+
+Project Methodology — IKEA Gifting Customer Analytics
+
+1. Data Source
+
+The project uses historical Online Retail transaction data covering two periods:
+- 2009–2010
+- 2010–2011
+
+The dataset contains transaction-level information such as invoice numbers, product details, quantities, prices, customer IDs and countries.
+
+2. Data Preparation Using SQL Server
+
+SQL Server was used to:
+- Import the two original datasets into separate tables.
+- Combine the datasets into a single transaction table.
+- Standardise date and price data types.
+- Check for missing values and invalid records.
+- Identify and remove duplicate records.
+- Create a cleaned transaction table for further analysis.
+
+3. Customer Analysis Using Python
+
+Python and Pandas were used to:
+- Load the cleaned transaction data.
+- Filter transactions to retain records with valid customer IDs and positive quantities.
+- Calculate customer-level RFM metrics:
+  - Recency: Days since the latest purchase.
+  - Frequency: Number of distinct invoices.
+  - Monetary: Total purchase value.
+- Assign RFM scores from 1 to 5.
+- Classify customers into business segments.
+- Apply a 90-day inactivity threshold to flag potentially churned customers.
+
+4. Final Analysis Dataset
+
+The customer-level RFM metrics and segment information were merged back into the transaction-level dataset.
+
+Additional fields such as InvoiceMonth and Revenue were calculated.
+
+The final dataset was exported to Excel for Power BI reporting.
+
+5. Power BI Dashboard
+
+Power BI was used to create an interactive dashboard with three pages:
+
+- Home: Project overview and navigation.
+- Business Overview: Business performance, revenue trends and key metrics.
+- RFM Analysis: Customer segments, segment performance and churn analysis.
+
+6. Tools Used
+
+- SQL Server Management Studio (SSMS)
+- Microsoft SQL Server
+- Python
+- Pandas
+- Jupyter Notebook
+- Microsoft Excel
+- Microsoft Power BI

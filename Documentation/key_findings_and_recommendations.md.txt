@@ -1,0 +1,41 @@
+
+Key Findings and Business Recommendations
+
+1. Project Analysis
+
+The project analyses historical retail transactions to understand customer purchasing behaviour, revenue contribution, customer segments and potential churn.
+
+2. Key Areas of Analysis
+
+Customer Segmentation
+Customers are grouped into business segments using their Recency, Frequency and Monetary scores.
+
+Customer Churn
+Customers with more than 90 days since their last purchase are flagged as potentially churned.
+
+Revenue Analysis
+Revenue is calculated using:
+
+Revenue = Quantity × Price
+
+Customer Behaviour
+The analysis explores purchase frequency, spending patterns and customer contribution across different segments.
+
+3. Business Recommendations
+
+Champions: Reward valuable customers through loyalty programmes and exclusive offers.
+Loyal: Encourage repeat purchases through personalised recommendations.
+At Risk: Run targeted re-engagement campaigns.
+New: Provide a positive first-purchase experience to encourage repeat purchases.
+Needs Attention: Use relevant promotions to encourage another purchase.
+Lost: Evaluate whether win-back campaigns are commercially worthwhile.
+
+4. Important Considerations
+
+The 90-day inactivity threshold is an analytical definition used in this project. It does not prove that a customer has permanently stopped purchasing.
+
+Recommendations should be evaluated using actual campaign results and business costs.
+
+5. Conclusion
+
+This project demonstrates how SQL, Python, Excel and Power BI can be used together to transform raw retail transactions into customer-level insights and interactive business reporting.

@@ -1,0 +1,29 @@
+
+# Data Dictionary — IKEA Gifting
+
+Column           Description
+
+Invoice          Unique invoice or transaction reference 
+StockCode        Product identification code 
+Description      Product description 
+Quantity         Number of units purchased 
+InvoiceDate      Date and time of the transaction 
+Price            Price per unit 
+Customer_ID      Customer identification number 
+Country          Customer's country 
+SourceSheet      Original dataset period from which the record came 
+
+## Final Analysis Dataset
+
+Column           Description 
+
+InvoiceMonth     Month of the transaction 
+Revenue          Quantity multiplied by unit price 
+Recency          Days since the customer's latest purchase 
+Frequency        Number of distinct invoices 
+Monetary         Total customer spending 
+R_Score          Recency score from 1 to 5 
+F_Score          Frequency score from 1 to 5 
+M_Score          Monetary score from 1 to 5 
+Segment          Assigned customer segment 
+IsChurned        Indicates whether recency exceeds 90 days 

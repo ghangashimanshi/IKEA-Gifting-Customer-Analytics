@@ -1,0 +1,37 @@
+
+# Business Problem — IKEA Gifting Customer Analytics
+
+## Project Background
+
+IKEA Gifting is a fictional retail business used as the case study for this data analytics project.
+
+The business has historical transaction data containing information about customer purchases, products, quantities, prices, dates and countries.
+
+## Business Problem
+
+The business needs to understand its customers' purchasing behaviour and identify opportunities to improve customer retention and sales performance.
+
+Without analysing transaction data, it can be difficult to identify:
+
+1. Which customers contribute the most revenue.
+2. Which customers purchase frequently.
+3. Which customers may have stopped purchasing.
+4. How customer purchasing patterns change over time.
+5. Which customer groups deserve targeted marketing attention.
+
+## Project Objectives
+
+1. Analyse historical retail transaction data.
+2. Clean and prepare the data using SQL.
+3. Calculate Recency, Frequency and Monetary (RFM) metrics using Python.
+4. Segment customers based on their purchasing behaviour.
+5. Identify potentially churned customers using a 90-day inactivity threshold.
+6. Build an interactive Power BI dashboard to communicate business insights.
+
+## Expected Business Value
+
+The analysis aims to help the business understand customer behaviour, identify valuable customer segments, monitor sales trends and develop better customer retention strategies.
+
+## Important Note
+
+IKEA Gifting is a fictional project case study and is not affiliated with or endorsed by the real IKEA company.
